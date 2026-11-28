@@ -1,25 +1,25 @@
 class Shk < Formula
   desc "shk CLI"
   homepage "https://github.com/Kazuki-tam/security-harness-kit"
-  version "0.7.7"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.7.7/shk-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "2c35f9d34465cb14093ed4a2a377c7ff23854f4908bf277f72ba009c47e61798"
+      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.8.0/shk-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "61b985257998638e36735c80dd346d54e1cc0b5dbe633eb75f11469cb74857b9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.7.7/shk-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "88d5f0d872d7f71318d9086d2fb03e057aa2c78c40996459e7bec506dcbfe7cb"
+      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.8.0/shk-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "78c004122fb22d0ab9aa21c8641427e4f87a152c9f662e1452aa55f36e648853"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.7.7/shk-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6621e646691ff48cdaecf3de760c930ee1816cac6650cded8a6afefa14550bba"
+      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.8.0/shk-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "db99b1880728d7384b4c125354a857b4f094c27758ab3bacf2896d431a8bba40"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.7.7/shk-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f4e4764ff7e477624db3cbb82e8d6d986e4a174f1c5f2ebf49f8fa33d9c1d551"
+      url "https://github.com/Kazuki-tam/security-harness-kit/releases/download/v0.8.0/shk-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "78814789fa4118db9829f8f266064cf71f7b44bf1c1682d81931f1927733fd3c"
     end
   end
   license "MIT"
